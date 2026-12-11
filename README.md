@@ -205,3 +205,10 @@ Developed as a full-stack software engineering project using the MERN stack.
 ### 4. Workspace Activity and Incident Tracking
 ![Workspace Activity and Incident Tracking](screenshots/workspace-activity-and-incident-tracking.png)
 
+## Live Demo
+
+**Live Application:** https://deploy-pulse-mern.vercel.app/
+
+**GitHub Repository:** https://github.com/AradhyaSinghal297/DeployPulse-MERN
+
+The application is deployed using Vercel (frontend), Render (backend), and MongoDB Atlas (database).
