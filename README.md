@@ -191,3 +191,17 @@ Failure simulation demonstrates deployment failure tracking, history management,
 ## Author
 
 Developed as a full-stack software engineering project using the MERN stack.
+## Application Screenshots
+
+### 1. Dashboard Overview
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### 2. Deployment Analytics & Health
+![Deployment Analytics and Health](screenshots/dashboard-details.png)
+
+### 3. Deployment Health and Recent Activity
+![Deployment Health and Recent Activity](screenshots/deployment-health-and-recent-activity.png)
+
+### 4. Workspace Activity and Incident Tracking
+![Workspace Activity and Incident Tracking](screenshots/workspace-activity-and-incident-tracking.png)
+
