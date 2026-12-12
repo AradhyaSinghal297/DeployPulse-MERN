@@ -217,7 +217,7 @@ The Code0 VS Code extension was used during the development process to assist wi
 - Evaluated API integration, state management and maintainability.
 - Independently verified the findings against the frontend implementation.
 
-- **Evidence:** [View Activity 3 — Frontend Assessment](assessment-evidence/Code0/Activity-03-Frontend-Assessment/Activity-03-Frontend-Assessment.pdf)
+**Evidence:** [View Activity 3 — Frontend Assessment](assessment-evidence/Code0/Activity-03-Frontend-Assessment/Activity-03-Frontend-Assessment.pdf)
 
 ### Usage Limitation
 
