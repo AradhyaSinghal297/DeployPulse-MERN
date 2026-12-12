@@ -202,11 +202,13 @@ The Code0 VS Code extension was used during the development process to assist wi
 - Analysed the existing project structure.
 - Identified frontend and backend responsibilities.
 - Independently verified the repository structure in VS Code.
+**Evidence:** [View Activity 1 — Repository Architecture Evidence](assessment-evidence/Code0/Activity-01-Repository-Architecture/Activity-01-Repository-Architecture.pdf)
 
 **Activity 2 — Backend API Architecture and Quality Assessment**
 - Reviewed API routes, controllers, models and services.
 - Evaluated database integration, validation and error handling.
 - Independently reviewed the findings against the backend source code.
+**Evidence:** [View Activity 2 — Backend API Assessment](assessment-evidence/Code0/Activity-02-Backend-API-Assessment/Activity-02-Backend-API-Assessment.pdf)
 
 **Activity 3 — Frontend Architecture and Code Quality Assessment**
 - Reviewed React components, routing and application structure.
