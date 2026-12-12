@@ -191,6 +191,34 @@ Failure simulation demonstrates deployment failure tracking, history management,
 ## Author
 
 Developed as a full-stack software engineering project using the MERN stack.
+
+## AI Development Experience — Code0
+
+The Code0 VS Code extension was used during the development process to assist with repository understanding and technical assessments.
+
+### Documented Code0 Activities
+
+**Activity 1 — Repository Architecture Understanding**
+- Analysed the existing project structure.
+- Identified frontend and backend responsibilities.
+- Independently verified the repository structure in VS Code.
+
+**Activity 2 — Backend API Architecture and Quality Assessment**
+- Reviewed API routes, controllers, models and services.
+- Evaluated database integration, validation and error handling.
+- Independently reviewed the findings against the backend source code.
+
+**Activity 3 — Frontend Architecture and Code Quality Assessment**
+- Reviewed React components, routing and application structure.
+- Evaluated API integration, state management and maintainability.
+- Independently verified the findings against the frontend implementation.
+
+### Usage Limitation
+
+Further Code0-assisted activities were attempted but could not be completed because the organisation's monthly usage allowance had been exhausted. The limitation was documented, and guidance was requested from the assessment team.
+
+Only the three successfully completed Code0 activities are documented here.
+
 ## Application Screenshots
 
 ### 1. Dashboard Overview
